@@ -28,6 +28,7 @@ function IlookRegistration({step}: PropsStep): JSX.Element {
       </CardContent>
       {
         links.map((link: string, i: number) =>
+
           <Box
             key={i}
             component='button'
